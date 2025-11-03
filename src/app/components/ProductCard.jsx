@@ -16,7 +16,7 @@ export default function ProductCard({ product, cart, setCart}) {
             disabled={product.stock === 0}
             className={`mt-2 px-4 py-2 rounded ${
             product.stock === 0 
-            ? 'bg-gray-400 cursor-not-allowed' : 'bg-blue-500 text-white'
+            ? 'bg-gray-400 cursor-not-allowed' : 'bg-blue-500 text-black'
             }`}
             >
             {product.stock === 0 ? 'Out of Stock' : 'Add'}

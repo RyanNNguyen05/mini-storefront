@@ -4,7 +4,7 @@ export default function CategoryFilter({ value, onChange }) {
         <select
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        calssName="border p-2 rounded"
+        className="border p-2 rounded"
         >
             <option value="">All Categories</option>
             <option value="Electronics">Electronics</option>

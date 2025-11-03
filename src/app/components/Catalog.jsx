@@ -11,6 +11,7 @@ export default function Catalog() {
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(false);
     const [category, setCategory] = useState('');
+    const [maxPrice, setMaxPrice] = useState('');
     const [cart, setCart] = useState({});
 
     useEffect(() => {
@@ -43,7 +44,7 @@ export default function Catalog() {
                 <PriceFilter value={maxPrice} onChange={setMaxPrice} />
             </div>
             <CartSummary cart= {cart} products={products} setCart={setCart}/>
-            <StatusMessage laoding={loading} error={error} products={filteredProducts} />
+            <StatusMessage loading={loading} error={error} products={filteredProducts} />
             <ProductList products={filteredProducts} cart={cart} setCart={setCart} />
         </div>
     );
